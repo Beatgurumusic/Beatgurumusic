@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vocal Practice Riyaz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <p class="eyebrow">Vocal Practice Riyaz</p>
+          <h1>Tanpura + Tabla Trainer</h1>
+          <p class="subtitle">
+            Choose your scale, set the tempo, and practice with a steady tanpura drone and tabla rhythm.
+          </p>
+        </div>
+        <button id="master-toggle" class="button button--ghost" type="button">
+          Audio: Off
+        </button>
+      </header>
+
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <h2>Tanpura</h2>
+            <p class="muted">Select a scale and sustain the drone.</p>
+          </div>
+          <button id="tanpura-toggle" class="button" type="button">Enable Tanpura</button>
+        </div>
+
+        <div class="grid">
+          <label class="control">
+            <span>Scale / Sa</span>
+            <select id="scale-select">
+              <option value="C">C (Sa)</option>
+              <option value="D">D (Re)</option>
+              <option value="E">E (Ga)</option>
+              <option value="F">F (Ma)</option>
+              <option value="G">G (Pa)</option>
+              <option value="A">A (Dha)</option>
+              <option value="B">B (Ni)</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Tanpura Volume</span>
+            <input id="tanpura-volume" type="range" min="0" max="100" value="55" />
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <h2>Tabla Rhythm</h2>
+            <p class="muted">Classic 16-beat theka with tempo control.</p>
+          </div>
+          <button id="tabla-toggle" class="button" type="button">Enable Tabla</button>
+        </div>
+
+        <div class="grid">
+          <label class="control">
+            <span>Tempo (BPM)</span>
+            <input id="tabla-tempo" type="range" min="40" max="200" value="80" />
+            <strong id="tempo-value" class="value">80 BPM</strong>
+          </label>
+          <label class="control">
+            <span>Tabla Volume</span>
+            <input id="tabla-volume" type="range" min="0" max="100" value="60" />
+          </label>
+        </div>
+      </section>
+
+      <section class="card card--info">
+        <h3>Practice tips</h3>
+        <ul>
+          <li>Warm up with Sa–Pa–Sa and slow taans.</li>
+          <li>Increase tempo by 5–10 BPM after steady repetitions.</li>
+          <li>Alternate between tanpura-only and full rhythm practice.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
